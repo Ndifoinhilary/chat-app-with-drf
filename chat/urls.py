@@ -1,0 +1,9 @@
+from django.urls import  path
+from . import views
+
+
+urlpatterns = [
+    path('start/', views.start_conversation, name='startConversation'),
+    path('<int:conversation_id>/', views.get_conversation, name='get_conversation'),
+    path('', views.conversations, name='conversations'),
+]
